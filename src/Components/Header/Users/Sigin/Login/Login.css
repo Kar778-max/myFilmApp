@@ -1,0 +1,15 @@
+.emailPorent{
+    width: 100%;
+    height: 25%;
+   
+}
+.emailInput{
+    width: 400px;
+    height: 50px;
+    border-radius: 50px;
+    text-align: center;
+}
+.errorMessage{
+  font-size: 20px;
+color: red;
+}

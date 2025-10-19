@@ -1,0 +1,19 @@
+.twis{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.twis button{
+    width: 200px;
+    height: 50px;
+    background-color: brown;
+    border-radius: 30px;
+    color: white;
+}
+.twis button:hover{
+    background-color: white;
+    border-color: brown;
+    color: brown;
+}

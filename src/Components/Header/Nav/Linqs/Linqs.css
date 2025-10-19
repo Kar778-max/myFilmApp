@@ -1,0 +1,13 @@
+.linqsParent {
+    width: 800px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    gap: 20px;
+  
+}
+.active{
+    color: red;
+}

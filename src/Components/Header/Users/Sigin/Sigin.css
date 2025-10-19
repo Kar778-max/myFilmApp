@@ -1,0 +1,41 @@
+.sigin {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+    align-items: center;
+    color: white;
+
+}
+.usersSigin {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 30px;
+}
+.usersSigin button{
+    width: 200px;
+    height: 40px;
+    text-align: center;
+    color: black;
+    background-color: white;
+    border-radius: 50px;
+}
+.usersSigin button:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    border-color: white;
+}
+
+.form{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        row-gap: 80px;
+}

@@ -1,0 +1,36 @@
+.AboutPorent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  animation: slideBounce 1.5s ease forwards;
+}
+
+.AboutPorent h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.5;
+  background: linear-gradient(90deg, #007bff, #ff6b6b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textPulse 2s ease-in-out infinite alternate;
+}
+
+
+@keyframes slideBounce {
+  0%   { opacity: 0; transform: translateY(-50px); }
+  60%  { opacity: 1; transform: translateY(20px); }
+  80%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+
+@keyframes textPulse {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}

@@ -1,0 +1,72 @@
+.clics {
+  display: flex;
+  gap: 10px;
+  margin: 20px;
+}
+
+.sigIn,
+.sigUp {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  color: white;
+}
+
+.sigIn {
+  background-color: #1976d2;
+}
+
+.sigIn:hover {
+  background-color: white;
+  color: #1976d2;
+  border: 1px solid #1976d2;
+  cursor: pointer;
+}
+
+.sigUp {
+  background-color: #43a047;
+}
+
+.sigUp:hover {
+  background-color: white;
+  color: #43a047;
+  border: 1px solid #43a047;
+  cursor: pointer;
+}
+
+
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 35%;
+    width: 500px;
+    height: 800px;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+
+}
+
+
+
+.closeBtn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+  background-color: red;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+}

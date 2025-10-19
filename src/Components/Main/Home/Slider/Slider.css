@@ -1,0 +1,40 @@
+.porentVideo {
+    width: 100%;
+    height: 500px;
+    border: 2px solid black;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.video-item video {
+    width: 100%;
+    height: 500px;
+    background: transparent;
+}
+
+.video-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 600px;
+    position: relative;
+}
+.mp4 {
+    border-radius: 20px;
+    
+    width: 100%;
+    height: 100%;
+}
+.arow{
+    font-size: 90px;
+    background-color: black;
+    color: white;
+    position: absolute;
+  
+}

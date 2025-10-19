@@ -1,0 +1,10 @@
+.Porenthome{
+    width: 100%;
+    height: auto;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    row-gap: 50px;
+    align-items: center;
+    
+}

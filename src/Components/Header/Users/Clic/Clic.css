@@ -1,0 +1,26 @@
+.clicPorent{
+    width: 10%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+   
+}
+.clicPorent button{
+    width: 70px;
+    border-radius: 30px;
+    background-color: brown;
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 100%;
+    padding: 10px;
+}
+.clicPorent button:hover{
+    background-color: white;
+    color: brown;
+    border-color: brown;
+}
+.users{
+    font-size: 50px;
+}
